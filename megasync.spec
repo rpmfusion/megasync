@@ -1,4 +1,4 @@
-%global sdk_version 10.21.0
+%global sdk_version 10.23.0
 %global source_suffix Linux
 
 %bcond_without dolphin
@@ -11,7 +11,7 @@
 %endif
 
 Name:       megasync
-Version:    6.7.0.3
+Version:    7.0.1.0
 Release:    1%{?dist}
 Summary:    Easy automated syncing between your computers and your MEGA cloud drive
 # MEGAsync is under a proprietary license, except the SDK which is BSD
@@ -263,6 +263,9 @@ popd
 %endif
 
 %changelog
+* Sun Dec 20 2026 Leigh Scott <leigh123linux@gmail.com> - 7.0.1.0-1
+- Update to 7.0.1.0
+
 * Sat Oct 31 2026 Leigh Scott <leigh123linux@gmail.com> - 6.7.0.3-1
 - Update to 6.7.0.3
 
