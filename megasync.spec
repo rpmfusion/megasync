@@ -37,11 +37,11 @@ BuildRequires:  c-ares-devel
 BuildRequires:  libatomic
 BuildRequires:  cryptopp-devel >= 5.6.5
 BuildRequires:  desktop-file-utils
-BuildRequires:  qt5-qtbase-devel >= 5.6
-BuildRequires:  qt5-qttools-devel
-BuildRequires:  qt5-qtsvg-devel
-BuildRequires:  qt5-qtx11extras-devel
-BuildRequires:  qt5-qtdeclarative-devel
+BuildRequires:  qt6-qtbase-devel >= 5.6
+BuildRequires:  qt6-qttools-devel
+BuildRequires:  qt6-qtsvg-devel
+BuildRequires:  qt6-qtdeclarative-devel
+BuildRequires:  qt6-qtscxml-devel
 BuildRequires:  fontpackages-filesystem
 BuildRequires:  LibRaw-devel
 BuildRequires:  libsodium-devel
@@ -199,7 +199,7 @@ desktop-file-install \
 rm -rf %{buildroot}%{_datadir}/icons/ubuntu*
 
 #Remove /opt directory
-rm -r %{buildroot}/opt
+rm -r %{buildroot}%{_prefix}/opt
 
 %if %{with dolphin}
 pushd src/MEGAShellExtDolphin
